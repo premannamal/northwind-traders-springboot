@@ -2,11 +2,13 @@ package com.pluralsight.workbook_9.northwind_traders_springboot.service;
 
 import com.pluralsight.workbook_9.northwind_traders_springboot.model.Product;
 import com.pluralsight.workbook_9.northwind_traders_springboot.repository.ProductRepository;
+import org.springframework.stereotype.Service;
 
 import java.math.BigDecimal;
 import java.util.List;
 import java.util.Optional;
 
+@Service
 public class ProductService {
     private final ProductRepository productRepository;
 

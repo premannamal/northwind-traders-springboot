@@ -10,9 +10,13 @@ import java.math.BigDecimal;
 public class Product {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name="ProductID")
     private long productId;
+    @Column(name="ProductName")
     private String name;
-    private String category;
+    @Column(name="CategoryID")
+    private int category;
+    @Column(name="UnitPrice")
     private BigDecimal price;
 
     //Gettors and settors
@@ -22,9 +26,9 @@ public class Product {
         return productId;
     }
 
-    /* public void setProductId(long productId) {
+    public void setProductId(long productId) {
         this.productId = productId;
-    } */
+    }
 
     // Getter and Setter for name
     public String getName() {
@@ -36,11 +40,11 @@ public class Product {
     }
 
     // Getter and Setter for category
-    public String getCategory() {
+    public int getCategory() {
         return category;
     }
 
-    public void setCategory(String category) {
+    public void setCategory(int category) {
         this.category = category;
     }
 
